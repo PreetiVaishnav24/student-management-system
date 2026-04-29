@@ -1,0 +1,22 @@
+/* Shared styles for Add and Edit pages */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--gray-400);
+  margin-bottom: 1.25rem;
+}
+.breadcrumb a {
+  color: var(--navy);
+  text-decoration: none;
+  font-weight: 500;
+}
+.breadcrumb a:hover { text-decoration: underline; }
+.breadcrumb-sep { color: var(--gray-400); }
+
+.form-page-header {
+  margin-bottom: 1.5rem;
+}
+.form-page-header h1 { font-size: 1.8rem; }
+.alert { margin-bottom: 1.25rem; }
